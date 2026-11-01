@@ -1,4 +1,4 @@
-# Strava (strava)
+# Strava
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,78 +66,206 @@
 
 Strava is a popular fitness tracking app and social network that allows athletes to track and analyze workouts including running, cycling, swimming, and 200+ other sport types. The Strava API enables developers to access athlete profiles, activities, segments, routes, clubs, gear, and time-series data streams. OAuth 2.0 is used for authentication with granular scope control. Rate limits apply: 100 requests per 15 minutes, 1000 per day.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/strava/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/strava/refs/heads/main/apis.yml)
+**Areas:** Cycling · Fitness · Fitness Tracking · Running · Sports
 
-## Scope
+## Strava on APIs.io
 
-- **Type:** Index
-- **Position:** Consumer
-- **Access:** 3rd-Party
+Everything profiled for Strava is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/strava/](https://apis.io/providers/strava/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (8)
 
-- Cycling
-- Fitness
-- Fitness Tracking
-- Running
-- Sports
+- [Strava Activities API](https://apis.io/apis/strava/strava-activities-api/) — Create, read, update, and delete workout activities. Activities represent recorded workouts including runs, rides, swims, and 200+ other sport types.
+- [Strava Athletes API](https://apis.io/apis/strava/strava-athletes-api/) — Access athlete profiles and statistics. Retrieve the authenticated athlete's profile and update their preferences.
+- [Strava Clubs API](https://apis.io/apis/strava/strava-clubs-api/) — Access Strava clubs — groups of athletes. View club details, members, and recent club activities.
+- [Strava Gear API](https://apis.io/apis/strava/strava-gear-api/) — Access athlete gear (bikes and shoes) used during activities.
+- [Strava Routes API](https://apis.io/apis/strava/strava-routes-api/) — Access and manage athlete-created routes. Routes are planned courses for rides or runs.
+- [Strava Segment Efforts API](https://apis.io/apis/strava/strava-segment-efforts-api/) — Access segment efforts — an athlete's attempt at a specific segment. Includes time, pace, and power data for each effort.
+- [Strava Segments API](https://apis.io/apis/strava/strava-segments-api/) — Access segments — specific sections of road or trail that athletes compete on. View segment details, starred segments, and leaderboards.
+- [Strava Streams API](https://apis.io/apis/strava/strava-streams-api/) — Access time-series data streams for activities and segments, including GPS coordinates, heart rate, power, cadence, speed, and altitude.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2025-03-01
-- **Modified:** 2026-05-30
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### AsyncAPI (1)
 
-### Strava API
+Event-driven and webhook contracts.
 
-The Strava API provides access to athlete profiles, activities (workouts), segments, routes, clubs, gear, and time-series data streams. Supports OAuth 2.0 with fine-grained scopes for reading activities, accessing private data, and writing updates. Rate limited to 100 requests/15 min and 1000 requests/day for default applications.
+- [Strava Webhooks API](https://apis.io/asyncapis/strava/strava-webhooks-asyncapi/)
 
-- **Human URL:** [https://developers.strava.com/](https://developers.strava.com/)
-- **Base URL:** `https://www.strava.com/api/v3`
+#### Event channels (1)
 
-#### Tags
+Individual events and webhooks the provider emits.
 
-- Cycling
-- Fitness
-- Fitness Tracking
-- Running
-- Sports
+- [webhook/callback](https://apis.io/channels/strava/webhook-callback/)
 
-#### Properties
+#### GraphQL (1)
 
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/strava/refs/heads/main/openapi/strava-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Documentation](https://developers.strava.com/docs/reference/)
-- [Authentication](https://developers.strava.com/docs/authentication/)
-- [Getting Started](https://developers.strava.com/docs/getting-started/)
-- [Rate Limits](https://developers.strava.com/docs/rate-limits/)
-- [Webhooks](https://developers.strava.com/docs/webhooks/)
-- [AsyncAPI](https://raw.githubusercontent.com/api-evangelist/strava/refs/heads/main/asyncapi/strava-webhooks-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
-- [Postman Collection](collections/strava.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/strava.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+GraphQL schemas.
 
-## Common Properties
+- [Moved to /providers/strava/](https://apis.io/graphqls/strava/strava-graphql/)
 
-- [GitHub Organization](https://github.com/strava)
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [strava](https://apis.io/servers/strava/strava/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Strava Agentic Access](https://apis.io/agentic-access/strava/strava-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [Strava Activity](https://apis.io/schemas/strava/strava-activity/)
+
+#### JSON Structure (1)
+
+Data models expressed in JSON Structure.
+
+- [Strava Activity Structure](https://apis.io/json-structure/strava/strava-activity-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Strava Context](https://apis.io/jsonld/strava/strava-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Strava Vocabulary](https://apis.io/vocabularies/strava/strava-vocabulary/)
+
+#### Examples (3)
+
+Example requests and responses.
+
+- [Strava Get Athlete Example](https://apis.io/examples/strava/strava-get-athlete-example/)
+- [Strava Get Segment Leaderboard Example](https://apis.io/examples/strava/strava-get-segment-leaderboard-example/)
+- [Strava List Activities Example](https://apis.io/examples/strava/strava-list-activities-example/)
+
+#### Collections (9)
+
+Postman and Open Collection request collections.
+
+- [Strava API](https://apis.io/collections/strava/open-strava/)
+- [Strava Activities API](https://apis.io/collections/strava/open-strava-activities-api/)
+- [Strava Activities Athletes API](https://apis.io/collections/strava/open-strava-athletes-api/)
+- [Strava Activities Clubs API](https://apis.io/collections/strava/open-strava-clubs-api/)
+- [Strava Activities Gear API](https://apis.io/collections/strava/open-strava-gear-api/)
+- [Strava Activities Routes API](https://apis.io/collections/strava/open-strava-routes-api/)
+- [Strava Activities Segment Efforts API](https://apis.io/collections/strava/open-strava-segment-efforts-api/)
+- [Strava Activities Segments API](https://apis.io/collections/strava/open-strava-segments-api/)
+- [Strava Activities Streams API](https://apis.io/collections/strava/open-strava-streams-api/)
+
+#### Governance rules (3)
+
+Spectral rulesets for the provider's contracts.
+
+- [Strava — asyncapi rules](https://apis.io/rules/strava/strava-asyncapi-spectral-rules/)
+- [Strava — jsonschema rules](https://apis.io/rules/strava/strava-jsonschema-spectral-rules/)
+- [Strava API Rules](https://apis.io/rules/strava/strava-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Strava Authentication](https://apis.io/security/strava/strava-authentication/)
+- [Strava Domain Security](https://apis.io/security/strava/strava-domain-security/)
+- [Strava Vulnerability Disclosure](https://apis.io/security/strava/strava-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Strava Scopes](https://apis.io/scopes/strava/strava-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Strava Plans Pricing](https://apis.io/plans/strava/strava-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Strava Rate Limits](https://apis.io/rate-limits/strava/strava-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Strava Finops](https://apis.io/finops/strava/strava-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://www.strava.com)
-- [Developer  Portal](https://developers.strava.com/)
 - [Documentation](https://developers.strava.com/docs/)
-- [Authentication](https://developers.strava.com/docs/authentication/)
-- [Terms of Service](https://www.strava.com/legal/api)
-- [Privacy Policy](https://www.strava.com/legal/privacy)
-- [Status Page](https://status.strava.com)
 - [Blog](https://blog.strava.com)
-- [Forum](https://communityhub.strava.com/developers)
-- [Sign Up](https://www.strava.com/register)
-- [Login](https://www.strava.com/login)
-- [App  Registration](https://www.strava.com/settings/api)
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/strava/refs/heads/main/openapi/strava-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [AsyncAPI](https://raw.githubusercontent.com/api-evangelist/strava/refs/heads/main/asyncapi/strava-webhooks-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
-- [JSON Schema](https://raw.githubusercontent.com/api-evangelist/strava/refs/heads/main/json-schema/strava-activity-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [J S O N L D Context](https://raw.githubusercontent.com/api-evangelist/strava/refs/heads/main/json-ld/strava-context.jsonld)
-- [Integrations](https://www.strava.com/apps)
+- [Terms of service](https://www.strava.com/legal/api)
+- [Privacy policy](https://www.strava.com/legal/privacy)
+- [GitHub](https://github.com/strava)
+- [Status](https://status.strava.com)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 50.0** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 68.3 |
+| Contract quality | 63.3 |
+| Contract governance | 13.6 |
+| Operational transparency | 44.7 |
+| Developer ergonomics | 48.8 |
+| Access clarity | 35.5 |
+
+**Agent readiness 46.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | verified |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | derived (partial credit) |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/strava/](https://apis.io/providers/strava/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Strava: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/strava/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
