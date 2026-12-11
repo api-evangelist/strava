@@ -99,12 +99,6 @@ Individual events and webhooks the provider emits.
 
 - [webhook/callback](https://apis.io/channels/strava/webhook-callback/)
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/strava/](https://apis.io/graphqls/strava/strava-graphql/)
-
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -117,11 +111,29 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Strava Agentic Access](https://apis.io/agentic-access/strava/strava-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (19)
 
 The data models the API reads and writes.
 
 - [Strava Activity](https://apis.io/schemas/strava/strava-activity/)
+- [ActivityStats](https://apis.io/schemas/strava/strava-activity-stats/)
+- [Comment](https://apis.io/schemas/strava/strava-comment/)
+- [DetailedActivity](https://apis.io/schemas/strava/strava-detailed-activity/)
+- [DetailedAthlete](https://apis.io/schemas/strava/strava-detailed-athlete/)
+- [DetailedClub](https://apis.io/schemas/strava/strava-detailed-club/)
+- [DetailedGear](https://apis.io/schemas/strava/strava-detailed-gear/)
+- [DetailedSegment](https://apis.io/schemas/strava/strava-detailed-segment/)
+- [DetailedSegmentEffort](https://apis.io/schemas/strava/strava-detailed-segment-effort/)
+- [Lap](https://apis.io/schemas/strava/strava-lap/)
+- [Route](https://apis.io/schemas/strava/strava-route/)
+- [SegmentLeaderboard](https://apis.io/schemas/strava/strava-segment-leaderboard/)
+- [StreamSet](https://apis.io/schemas/strava/strava-stream-set/)
+- [SummaryActivity](https://apis.io/schemas/strava/strava-summary-activity/)
+- [SummaryAthlete](https://apis.io/schemas/strava/strava-summary-athlete/)
+- [SummaryClub](https://apis.io/schemas/strava/strava-summary-club/)
+- [SummarySegment](https://apis.io/schemas/strava/strava-summary-segment/)
+- [UpdatableActivity](https://apis.io/schemas/strava/strava-updatable-activity/)
+- [Zones](https://apis.io/schemas/strava/strava-zones/)
 
 #### JSON Structure (1)
 
@@ -162,6 +174,19 @@ Postman and Open Collection request collections.
 - [Strava Activities Segment Efforts API](https://apis.io/collections/strava/open-strava-segment-efforts-api/)
 - [Strava Activities Segments API](https://apis.io/collections/strava/open-strava-segments-api/)
 - [Strava Activities Streams API](https://apis.io/collections/strava/open-strava-streams-api/)
+
+#### Overlays (8)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Strava Activities Api Phrasing Overlay](https://apis.io/overlays/strava/strava-activities-api-phrasing-overlay/)
+- [Strava Athletes Api Phrasing Overlay](https://apis.io/overlays/strava/strava-athletes-api-phrasing-overlay/)
+- [Strava Clubs Api Phrasing Overlay](https://apis.io/overlays/strava/strava-clubs-api-phrasing-overlay/)
+- [Strava Gear Api Phrasing Overlay](https://apis.io/overlays/strava/strava-gear-api-phrasing-overlay/)
+- [Strava Routes Api Phrasing Overlay](https://apis.io/overlays/strava/strava-routes-api-phrasing-overlay/)
+- [Strava Segment Efforts Api Phrasing Overlay](https://apis.io/overlays/strava/strava-segment-efforts-api-phrasing-overlay/)
+- [Strava Segments Api Phrasing Overlay](https://apis.io/overlays/strava/strava-segments-api-phrasing-overlay/)
+- [Strava Streams Api Phrasing Overlay](https://apis.io/overlays/strava/strava-streams-api-phrasing-overlay/)
 
 #### Governance rules (3)
 
@@ -209,6 +234,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.strava.com)
 - [Documentation](https://developers.strava.com/docs/)
+- [Getting started](https://developers.strava.com/docs/getting-started)
+- [Pricing](https://www.strava.com/pricing)
+- [Support](https://support.strava.com)
+- [Changelog](https://stories.strava.com/topics/whats-new)
 - [Blog](https://blog.strava.com)
 - [Terms of service](https://www.strava.com/legal/api)
 - [Privacy policy](https://www.strava.com/legal/privacy)
@@ -217,18 +246,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 50.0** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 52.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 68.3 |
-| Contract quality | 63.3 |
+| Contract quality | 65.1 |
 | Contract governance | 13.6 |
-| Operational transparency | 44.7 |
+| Operational transparency | 42.9 |
 | Developer ergonomics | 48.8 |
-| Access clarity | 35.5 |
+| Access clarity | 46.8 |
 
-**Agent readiness 46.9** — agent-ready (gated down from agent-native)
+**Agent readiness 51.3** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -238,10 +267,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -253,6 +282,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
 
