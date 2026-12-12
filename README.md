@@ -87,10 +87,11 @@ Everything profiled for Strava is published on APIs.io rather than in this repos
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
+- [Strava Webhooks](https://apis.io/asyncapis/strava/strava-webhooks/)
 - [Strava Webhooks API](https://apis.io/asyncapis/strava/strava-webhooks-asyncapi/)
 
 #### Event channels (1)
